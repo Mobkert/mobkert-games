@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobkert Games</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070d'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='28' font-weight='700' fill='%232ee7ff'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div class="world" id="world" aria-hidden="true">
+    <div class="bg-layer is-on" data-bg="home"></div>
+
+    <div class="bg-layer bg-blob" data-bg="blob"></div>
+
+    <div class="bg-layer bg-cards" data-bg="cards">
+      <div class="cards-sky"></div>
+      <div class="cards-sun"></div>
+      <div class="cards-cloud cards-cloud--a"></div>
+      <div class="cards-cloud cards-cloud--b"></div>
+      <div class="cards-hill cards-hill--back"></div>
+      <div class="cards-hill cards-hill--front"></div>
+      <div class="cards-ground"></div>
+    </div>
+
+    <div class="bg-layer bg-fischer" data-bg="fischer"></div>
+
+    <div class="bg-layer bg-froot" data-bg="froot">
+      <div class="froot-sun"></div>
+      <div class="froot-cloud froot-cloud--a"></div>
+      <div class="froot-cloud froot-cloud--b"></div>
+      <div class="froot-hill froot-hill--back"></div>
+      <div class="froot-hill froot-hill--front"></div>
+      <span class="froot-float">🥕</span>
+      <span class="froot-float froot-float--2">🍓</span>
+      <span class="froot-float froot-float--3">🍉</span>
+      <span class="froot-float froot-float--4">🍇</span>
+    </div>
+
+    <div class="bg-layer bg-terraria" data-bg="terraria">
+      <canvas data-pixel="scene"></canvas>
+    </div>
+
+    <div class="bg-layer bg-unfair" data-bg="unfair"></div>
+  </div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="shock" id="shock" aria-hidden="true"></div>
+
+  <header class="lockup" id="lockup">
+    <div class="lockup-inner" id="lockup-inner">
+      <p class="mobkert" id="mobkert">mobkert</p>
+      <p class="games-word" aria-label="games">
+        <span>g</span><span>a</span><span>m</span><span>e</span><span>s</span>
+      </p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="grid" id="grid" aria-label="Games"></section>
+    <article class="detail" id="detail" hidden></article>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
